@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="pbYyuJoobCno8BpE7Gvm">
-    <mxGraphModel dx="1715" dy="1824" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1461" dy="1637" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -19,34 +19,72 @@
         <mxCell id="pSOjmuh8hwoq3tEpwAI1-5" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.7;dx=34.5;direction=south;notch=0;" value="" vertex="1">
           <mxGeometry height="70" width="30" x="64" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="pSOjmuh8hwoq3tEpwAI1-6" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="流程" vertex="1">
-          <mxGeometry height="116" width="240" x="-200" y="300" as="geometry">
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-7" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.7;dx=34.5;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="30" x="63" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-8" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="流程" vertex="1">
+          <mxGeometry height="146" width="240" x="-201" y="650" as="geometry">
+            <mxRectangle height="30" width="140" x="80" y="200" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-9" parent="wOMS8cXTA4Cp4JGnQ-vH-8" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="在NCBI等平台上下载所需序列" vertex="1">
+          <mxGeometry height="30" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-10" parent="wOMS8cXTA4Cp4JGnQ-vH-8" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="处理序列" vertex="1">
+          <mxGeometry height="30" width="240" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-11" parent="wOMS8cXTA4Cp4JGnQ-vH-8" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontColor=default;" value="得到多序列比对文件，&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;画进化树&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="240" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-12" parent="wOMS8cXTA4Cp4JGnQ-vH-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="分析序列" vertex="1">
+          <mxGeometry height="30" width="240" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-13" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="&lt;span style=&quot;font-size: 14px; white-space: nowrap;&quot;&gt;参考结构筛选及处理&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="290" x="-67" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-14" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="涉及工具" vertex="1">
+          <mxGeometry height="144" width="240" x="119" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-15" parent="wOMS8cXTA4Cp4JGnQ-vH-14" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="序列：NCBI等" vertex="1">
+          <mxGeometry height="34" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-16" parent="wOMS8cXTA4Cp4JGnQ-vH-14" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="处理序列等：seqkit、SnapGene" vertex="1">
+          <mxGeometry height="34" width="240" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-17" parent="wOMS8cXTA4Cp4JGnQ-vH-14" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="多序列比对文件，系统发育树：MAGA、mafft、Phylosuite、Figtree等" vertex="1">
+          <mxGeometry height="50" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-18" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;" value="&lt;div&gt;&lt;span style=&quot;font-weight: 400; white-space: nowrap;&quot;&gt;&lt;font size=&quot;3&quot;&gt;参考结构筛选及处理&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="260" width="509" x="-170" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="pSOjmuh8hwoq3tEpwAI1-6" parent="wOMS8cXTA4Cp4JGnQ-vH-18" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="流程" vertex="1">
+          <mxGeometry height="140" width="207" x="24" y="70" as="geometry">
             <mxRectangle height="30" width="140" x="80" y="200" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="pSOjmuh8hwoq3tEpwAI1-7" parent="pSOjmuh8hwoq3tEpwAI1-6" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="在NCBI等平台上下载所需序列" vertex="1">
-          <mxGeometry height="30" width="240" y="26" as="geometry" />
+          <mxGeometry height="30" width="207" y="26" as="geometry" />
         </mxCell>
         <mxCell id="pSOjmuh8hwoq3tEpwAI1-8" parent="pSOjmuh8hwoq3tEpwAI1-6" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="处理序列" vertex="1">
-          <mxGeometry height="30" width="240" y="56" as="geometry" />
+          <mxGeometry height="30" width="207" y="56" as="geometry" />
         </mxCell>
-        <mxCell id="pSOjmuh8hwoq3tEpwAI1-9" parent="pSOjmuh8hwoq3tEpwAI1-6" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="分析序列的多序列比对文件，画进化树" vertex="1">
-          <mxGeometry height="30" width="240" y="86" as="geometry" />
+        <mxCell id="pSOjmuh8hwoq3tEpwAI1-9" parent="pSOjmuh8hwoq3tEpwAI1-6" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontColor=default;" value="得到多序列比对文件，&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;画进化树&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="207" y="86" as="geometry" />
         </mxCell>
-        <mxCell id="pSOjmuh8hwoq3tEpwAI1-25" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="&lt;span style=&quot;font-size: 14px; white-space: nowrap;&quot;&gt;参考结构筛选及处理&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="290" x="-66" y="220" as="geometry" />
+        <mxCell id="wOMS8cXTA4Cp4JGnQ-vH-6" parent="pSOjmuh8hwoq3tEpwAI1-6" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="分析序列" vertex="1">
+          <mxGeometry height="30" width="207" y="110" as="geometry" />
         </mxCell>
-        <mxCell id="pSOjmuh8hwoq3tEpwAI1-26" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="涉及工具" vertex="1">
-          <mxGeometry height="116" width="240" x="120" y="300" as="geometry" />
+        <mxCell id="pSOjmuh8hwoq3tEpwAI1-26" parent="wOMS8cXTA4Cp4JGnQ-vH-18" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="涉及工具" vertex="1">
+          <mxGeometry height="140" width="220" x="270" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="pSOjmuh8hwoq3tEpwAI1-27" parent="pSOjmuh8hwoq3tEpwAI1-26" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="Item 1" vertex="1">
-          <mxGeometry height="30" width="240" y="26" as="geometry" />
+        <mxCell id="pSOjmuh8hwoq3tEpwAI1-27" parent="pSOjmuh8hwoq3tEpwAI1-26" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="序列：NCBI等" vertex="1">
+          <mxGeometry height="34" width="220" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="pSOjmuh8hwoq3tEpwAI1-28" parent="pSOjmuh8hwoq3tEpwAI1-26" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="Item 2" vertex="1">
-          <mxGeometry height="30" width="240" y="56" as="geometry" />
+        <mxCell id="pSOjmuh8hwoq3tEpwAI1-28" parent="pSOjmuh8hwoq3tEpwAI1-26" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="处理序列等：seqkit、SnapGene" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="pSOjmuh8hwoq3tEpwAI1-29" parent="pSOjmuh8hwoq3tEpwAI1-26" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="Item 3" vertex="1">
-          <mxGeometry height="30" width="240" y="86" as="geometry" />
+        <mxCell id="pSOjmuh8hwoq3tEpwAI1-29" parent="pSOjmuh8hwoq3tEpwAI1-26" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="多序列比对文件，系统发育树：MAGA、mafft、Phylosuite、Figtree等" vertex="1">
+          <mxGeometry height="50" width="220" y="90" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
